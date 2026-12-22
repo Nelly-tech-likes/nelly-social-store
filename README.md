@@ -1,1 +1,1 @@
-# nelly-social-store
+# nelly-tech-store
